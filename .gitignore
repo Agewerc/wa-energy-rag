@@ -1,0 +1,31 @@
+# Credentials - NEVER commit
+ai_credentials.py
+*.env
+.env*
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ChromaDB local storage
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit secrets (for deployment)
+.streamlit/secrets.toml
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
